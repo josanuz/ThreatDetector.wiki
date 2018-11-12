@@ -10,5 +10,5 @@ los mensajes van a ser una simulación con la siguiente información
     - Host
 * Protocolo (HTTP /POP3 /IMAP)
 * Length
-* Parámetro Artificial para engañar un poco al ML (nombre pendiente)
+* Parámetros Artificiales para engañar un poco al ML (nombres pendientes)
 * Contenido
