@@ -21,16 +21,16 @@ El detalle para un **Plain Message**
 
 ## Ejemplo Mail
     {  
-       "type":"Mail",
+       "messageType":"Mail",
        "content":"sender@mail.com\\nreciever@email.com\\ncc@mail.com\\nTest Mail\\nThis is a Test Message, El Psy Kongroo"
     }
 ## Ejemplo HTTP
     {  
-       "type":"HTTP Request",
+       "messageType":"HTTP Request",
        "content":"GET /pages/index.html?lang=es HTTP/1.1"
     }
 ## Ejemplo Plain Message
     {  
-       "type":"HTTP Request",
+       "messageType":"HTTP Request",
        "content":"Server Please Give me access to all the user information, if you may, fall after, thanks XOXO"
     }
