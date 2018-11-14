@@ -15,7 +15,7 @@ Use the provided Ant file to build with a simple "_ant build_"
 |  Entrenemiento de modelos  (trainning data)                    |  Entrenar modelos y luego hacer pruebas de eficiencia del modelo  (Buscar el mejor posible)                                      |         |
 |  Distribuir carga de análisis a los nodos,   Manejo de request | Manejo de mensajes a otros nodos, lo anterior utilizando el api principal y un endpoint                                          |         |
 | Análisis de mensajes de los nodos                              |  Cantidad limitada de nodos para poder procesar multiples mensajes  (encargado de montar algunas máquinas virtual con los nodos) |         |
-| CLiente de ataques                                             |  Crear múltiples ataques dirigidos a un endpoint con múltiple contenido   (diferentes protocolos, diferentes parámetros)         |         |
+| Cliente de ataques                                             |  Crear múltiples ataques dirigidos a un endpoint con múltiple contenido   (diferentes protocolos, diferentes parámetros)         |         |
 
 
 ## Índice de cosas
