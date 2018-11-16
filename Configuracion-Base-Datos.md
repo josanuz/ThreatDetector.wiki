@@ -7,7 +7,7 @@ We are using Couchdb for storing Thread data on Ubuntu 16.04 Xenial.
 
 # Windows 10
 
-Follow this (link)[http://docs.couchdb.org/en/stable/install/windows.html] for instructions
+Follow this [link](http://docs.couchdb.org/en/stable/install/windows.html) for instructions of couch installation on a computer running Windows 10
 
 # Ubuntu 16.04
 
