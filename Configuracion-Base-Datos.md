@@ -1,7 +1,7 @@
 We are using Couchdb for storing Thread data on Ubuntu 16.04 Xenial. 
 
 
-<img src="http://couchdb.apache.org/image/couch@2x.png" alt="drawing" style="width:200px;"/>
+<img src="http://couchdb.apache.org/image/couch@2x.png" alt="drawing" style="width:200px; height:200px;"/>
 
 ***
 
