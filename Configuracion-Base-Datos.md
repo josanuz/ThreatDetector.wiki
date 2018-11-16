@@ -5,9 +5,13 @@ We are using Couchdb for storing Thread data on Ubuntu 16.04 Xenial.
 
 ***
 
+# Windows 10
 
+Follow this (link)[http://docs.couchdb.org/en/stable/install/windows.html] for instructions
 
-# Install and configure LAMP Server 
+# Ubuntu 16.04
+
+## Install and configure LAMP Server 
 
 Install tasksel
 
@@ -36,7 +40,7 @@ After installing Lamp Server, check Apache is running using the following comman
 
 ```
 
-# Install and configure Apache CouchDB
+## Install and configure Apache CouchDB
 
 
 Add the official repository of CouchDB itself for easy installation through the package manager with the following command:
@@ -65,7 +69,7 @@ $ sudo apt-get install couchdb
 The following image will popup
 ![CouchDbPop1](https://www.hugeserver.com/kb/wp-content/uploads/2018/02/couchdbprmpt1.png)
 
-## Stand Alone
+### Stand Alone
 
 Bind your address, this allows to be access by any network 
 ![ImagePop up 2](https://www.hugeserver.com/kb/wp-content/uploads/2018/02/coudbprmpt2.png)
