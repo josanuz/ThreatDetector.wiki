@@ -70,7 +70,7 @@ The following image will popup
 Bind your address, this allows to be access by any network 
 ![ImagePop up 2](https://www.hugeserver.com/kb/wp-content/uploads/2018/02/coudbprmpt2.png)
 
-
+Then add a new password for you admin user
 
 
 
