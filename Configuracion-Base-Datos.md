@@ -1,10 +1,9 @@
-We are using Couchdb for storing Thread data. 
+We are using Couchdb for storing Thread data on Ubuntu 16.04 Xenial. 
 
-![CouchDB](http://couchdb.apache.org/image/couch@2x.png)
+![CouchDB](http://couchdb.apache.org/image/couch@2x.png =100x20)
 
 ***
 
-We install all the configuration on Ubuntu 16.04
 
 
 # Install and configure LAMP Server 
